@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Stap Dream</title>
+
+<style>
+
+body{
+margin:0;
+font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto;
+background:linear-gradient(180deg,#f4f2ff,#ffffff,#f1ecff);
+color:#1d1d1f;
+scroll-behavior:smooth;
+overflow-x:hidden;
+}
+
+/* NAVBAR */
+
+nav{
+position:fixed;
+width:100%;
+background:rgba(255,255,255,0.8);
+backdrop-filter:blur(10px);
+padding:15px;
+text-align:center;
+z-index:1000;
+box-shadow:0 5px 15px rgba(0,0,0,0.05);
+}
+
+nav a{
+margin:20px;
+text-decoration:none;
+color:#333;
+font-weight:500;
+transition:0.3s;
+}
+
+nav a:hover{
+color:#6b3df0;
+}
+
+/* HERO */
+
+.hero{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+background:
+radial-gradient(circle at top,#e9e3ff,transparent),
+linear-gradient(180deg,#f4f2ff,#ffffff);
+}
+
+.hero h1{
+font-size:65px;
+color:#5c35ff;
+margin-bottom:10px;
+animation:fadeUp 1.2s ease;
+}
+
+.hero p{
+font-size:22px;
+max-width:650px;
+animation:fadeUp 1.6s ease;
+}
+
+button{
+margin-top:35px;
+padding:14px 32px;
+background:linear-gradient(135deg,#7a5cff,#5c35ff);
+border:none;
+border-radius:30px;
+color:white;
+font-size:16px;
+cursor:pointer;
+transition:0.3s;
+box-shadow:0 10px 25px rgba(92,53,255,0.4);
+animation:fadeUp 2s ease;
+}
+
+button:hover{
+transform:scale(1.05);
+box-shadow:0 15px 35px rgba(92,53,255,0.5);
+}
+
+/* SECTIONS */
+
+.section{
+padding:120px 20px;
+max-width:1100px;
+margin:auto;
+text-align:center;
+opacity:0;
+transform:translateY(40px);
+transition:all 1s ease;
+}
+
+.section.show{
+opacity:1;
+transform:translateY(0);
+}
+
+.section h2{
+font-size:42px;
+color:#5c35ff;
+margin-bottom:25px;
+}
+
+/* CARDS */
+
+.cards{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:25px;
+margin-top:40px;
+}
+
+.card{
+background:linear-gradient(180deg,#ffffff,#f5f2ff);
+padding:30px;
+border-radius:18px;
+width:270px;
+box-shadow:0 15px 35px rgba(0,0,0,0.08);
+transition:0.4s;
+}
+
+.card:hover{
+transform:translateY(-10px) scale(1.03);
+box-shadow:0 20px 45px rgba(0,0,0,0.15);
+}
+
+/* IMPACT */
+
+.impact{
+background:linear-gradient(180deg,#ede7ff,#f7f5ff);
+padding:120px 20px;
+text-align:center;
+}
+
+.big{
+font-size:80px;
+font-weight:bold;
+color:#6b3df0;
+animation:pulse 2s infinite;
+}
+
+/* TEAM */
+
+.team{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:25px;
+margin-top:40px;
+}
+
+.member{
+background:linear-gradient(180deg,#ffffff,#f3efff);
+padding:25px;
+border-radius:18px;
+width:230px;
+box-shadow:0 10px 25px rgba(0,0,0,0.08);
+transition:0.3s;
+}
+
+.member:hover{
+transform:translateY(-8px);
+}
+
+/* CONTACT */
+
+.contact{
+background:linear-gradient(180deg,#f1ecff,#ffffff);
+padding:100px;
+text-align:center;
+}
+
+.whatsapp{
+display:inline-block;
+margin-top:20px;
+background:#25D366;
+padding:15px 28px;
+border-radius:10px;
+color:white;
+text-decoration:none;
+font-weight:bold;
+transition:0.3s;
+}
+
+.whatsapp:hover{
+transform:scale(1.05);
+background:#20bd5a;
+}
+
+/* FOOTER */
+
+footer{
+background:#1c1c1f;
+color:white;
+padding:40px;
+text-align:center;
+font-size:14px;
+}
+
+/* ANIMACIONES */
+
+@keyframes fadeUp{
+
+0%{
+opacity:0;
+transform:translateY(40px);
+}
+
+100%{
+opacity:1;
+transform:translateY(0);
+}
+
+}
+
+@keyframes pulse{
+
+0%{
+transform:scale(1);
+}
+
+50%{
+transform:scale(1.1);
+}
+
+100%{
+transform:scale(1);
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav>
+
+<a href="#inicio">Inicio</a>
+<a href="#problema">Problema</a>
+<a href="#mision">Misión</a>
+<a href="#metodo">Método</a>
+<a href="#impacto">Impacto</a>
+<a href="#equipo">Equipo</a>
+<a href="#contacto">Contacto</a>
+
+</nav>
+
+
+<!-- HERO -->
+
+<section class="hero" id="inicio">
+
+<h1>Stap Dream</h1>
+
+<p>
+Transformando ideas en negocios rentables y accesibles para todos.
+</p>
+
+<button onclick="document.getElementById('problema').scrollIntoView()">
+Descubrir más
+</button>
+
+</section>
+
+
+<!-- PROBLEMA -->
+
+<section class="section" id="problema">
+
+<h2>Barreras para Emprender</h2>
+
+<p>
+Muchos emprendedores enfrentan dificultades como falta de recursos,
+financiación limitada y falta de educación empresarial.
+</p>
+
+<div class="cards">
+
+<div class="card">
+<h3>Financiación limitada</h3>
+<p>Muchos emprendedores generan menos ingresos por falta de inversión.</p>
+</div>
+
+<div class="card">
+<h3>Falta de recursos</h3>
+<p>Acceso limitado a educación empresarial y herramientas.</p>
+</div>
+
+<div class="card">
+<h3>Falta de estructura</h3>
+<p>Sin un método claro emprender se vuelve caótico.</p>
+</div>
+
+</div>
+
+</section>
+
+
+<!-- MISION -->
+
+<section class="section" id="mision">
+
+<h2>Misión</h2>
+
+<p>
+Democratizar el acceso al conocimiento empresarial para personas
+con pocos recursos.
+</p>
+
+<h2>Visión</h2>
+
+<p>
+Ser la plataforma líder de guías de emprendimiento para comunidades
+vulnerables.
+</p>
+
+<p><b>Meta: ayudar a más de 100,000 emprendedores para 2030.</b></p>
+
+</section>
+
+
+<!-- METODO -->
+
+<section class="section" id="metodo">
+
+<h2>Método Stap Dream</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Ideas de negocio</h3>
+<p>Más de 50 ideas de negocio con baja inversión.</p>
+</div>
+
+<div class="card">
+<h3>Plantillas</h3>
+<p>Modelos de plan de negocio y herramientas estratégicas.</p>
+</div>
+
+<div class="card">
+<h3>Herramientas digitales</h3>
+<p>Uso de software gratuito y recursos online.</p>
+</div>
+
+</div>
+
+</section>
+
+
+<!-- IMPACT -->
+
+<section class="impact" id="impacto">
+
+<h2>Impacto</h2>
+
+<div class="big">85%</div>
+
+<p>Tasa de supervivencia en startups aceleradas.</p>
+
+</section>
+
+
+<!-- TEAM -->
+
+<section class="section" id="equipo">
+
+<h2>Equipo Stap Dream</h2>
+
+<div class="team">
+
+<div class="member">
+<h3>Paula Esparza</h3>
+<p><b>Encargada - Marketing</b></p>
+<p>Responsable del crecimiento y comunicación del proyecto.</p>
+</div>
+
+<div class="member">
+<h3>Sharit Tique</h3>
+<p><b>Diseñador Multimedia</b></p>
+<p>Desarrolla contenido visual y multimedia.</p>
+</div>
+
+<div class="member">
+<h3>Andres Sierra</h3>
+<p><b>Animador y Programador</b></p>
+<p>Desarrollo de animaciones y tecnología del proyecto.</p>
+</div>
+
+<div class="member">
+<h3>Anderson Sarmiento</h3>
+<p><b>Ilustrador y Diseñador Gráfico</b></p>
+<p>Encargado de la identidad visual.</p>
+</div>
+
+</div>
+
+</section>
+
+
+<!-- CONTACT -->
+
+<section class="contact" id="contacto">
+
+<h2>Contacto</h2>
+
+<p>Email: stapdream2011@gmail.com</p>
+
+<p>Teléfono: +57 310 2396600</p>
+
+<a class="whatsapp" href="https://wa.me/573102396600">
+Contactar por WhatsApp
+</a>
+
+</section>
+
+
+<footer>
+
+<p>© 2026 Stap Dream</p>
+
+<p>
+Términos y condiciones: La información presentada es informativa
+y puede actualizarse en cualquier momento.
+</p>
+
+</footer>
+
+
+<script>
+
+/* animacion al hacer scroll */
+
+const sections = document.querySelectorAll(".section");
+
+window.addEventListener("scroll",()=>{
+
+sections.forEach(sec=>{
+
+const top = sec.getBoundingClientRect().top;
+
+if(top < window.innerHeight - 100){
+
+sec.classList.add("show");
+
+}
+
+});
+
+});
+
+</script>
+
+
+</body>
+</html>
